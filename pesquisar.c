@@ -3,6 +3,8 @@
 #include "produto.h"
 #include "utils.h"
 
+void pesquisarProduto(void);
+
 /* Retorna 1 se "busca" aparecer dentro de "texto",
    ignorando diferencas entre letras maiusculas e minusculas. */
 static int contemTexto(const char *texto, const char *busca) {

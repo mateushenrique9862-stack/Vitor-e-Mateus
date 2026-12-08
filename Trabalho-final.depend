@@ -138,3 +138,52 @@
 	<string.h>
 	"utils.h"
 
+1796684122 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\compra.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796684167 c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\produto.h
+
+1796667385 c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\utils.h
+
+1796683078 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\editar.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796726013 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\excluir.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796674856 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\listar.c
+	<stdio.h>
+	"produto.h"
+
+1796729648 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\main.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+	"produto.h"
+
+1796729648 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\pesquisar.c
+	<stdio.h>
+	<ctype.h>
+	"produto.h"
+	"utils.h"
+
+1796726020 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\resumo.c
+	<stdio.h>
+	"produto.h"
+
+1796667412 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\utils.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+
+1796674142 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\inserir.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+

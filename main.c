@@ -3,17 +3,6 @@
 #include "utils.h"
 #include "produto.h"
 
-void excluirProduto(){
-    printf("Digite o id do produto que deseja excluir: ");
-}
-void pesquisarProduto(){
-    printf("Digite o id do produto que deseja pesquisar: ");
-}
-void resumoProdutos(){
-    printf("Resumo dos produtos: \n");
-}
-
-
 
 int main(void){
     int opcao;
