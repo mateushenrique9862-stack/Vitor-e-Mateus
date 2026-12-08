@@ -1,0 +1,140 @@
+# depslib dependency file v1.0
+1796668353 source:c:\users\usuário\documents\trabalho final\trabalho-final\main.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+
+1796667385 c:\users\usuário\documents\trabalho final\trabalho-final\utils.h
+
+1796675141 source:c:\users\usuário\documents\trabalho-final\main.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+	"produto.h"
+
+1796667385 c:\users\usuário\documents\trabalho-final\utils.h
+
+1796667412 source:c:\users\usuário\documents\trabalho-final\utils.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+
+1796684167 c:\users\usuário\documents\trabalho-final\produto.h
+
+1796674142 source:c:\users\usuário\documents\trabalho-final\inserir.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796674856 source:c:\users\usuário\documents\trabalho-final\listar.c
+	<stdio.h>
+	"produto.h"
+
+1796683078 source:c:\users\usuário\documents\trabalho-final\editar.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796684122 source:c:\users\usuário\documents\trabalho-final\compra.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796684122 source:c:\users\1647406\downloads\trabalho-final - copia\compra.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796684167 c:\users\1647406\downloads\trabalho-final - copia\produto.h
+
+1796667385 c:\users\1647406\downloads\trabalho-final - copia\utils.h
+
+1796683078 source:c:\users\1647406\downloads\trabalho-final - copia\editar.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796674142 source:c:\users\1647406\downloads\trabalho-final - copia\inserir.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796674856 source:c:\users\1647406\downloads\trabalho-final - copia\listar.c
+	<stdio.h>
+	"produto.h"
+
+1796683780 source:c:\users\1647406\downloads\trabalho-final - copia\main.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+	"produto.h"
+
+1796667412 source:c:\users\1647406\downloads\trabalho-final - copia\utils.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+
+1796726013 source:c:\users\1647406\downloads\trabalho-final - copia\excluir.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796726020 source:c:\users\1647406\downloads\trabalho-final - copia\resumo.c
+	<stdio.h>
+	"produto.h"
+
+1796727725 source:c:\users\1647406\downloads\trabalho-final - copia\pesquisar.c
+	<stdio.h>
+	<ctype.h>
+	"produto.h"
+	"utils.h"
+
+1796684122 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\compra.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796684167 c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\produto.h
+
+1796667385 c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\utils.h
+
+1796683078 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\editar.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796726013 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\excluir.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796674142 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\inserir.c
+	<stdio.h>
+	"produto.h"
+	"utils.h"
+
+1796674856 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\listar.c
+	<stdio.h>
+	"produto.h"
+
+1796728129 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\main.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+	"produto.h"
+
+1796727725 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\pesquisar.c
+	<stdio.h>
+	<ctype.h>
+	"produto.h"
+	"utils.h"
+
+1796726020 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\resumo.c
+	<stdio.h>
+	"produto.h"
+
+1796667412 source:c:\users\1647406\documents\nova pasta (2)\vitor-e-mateus\trabalho-final - copia\utils.c
+	<stdio.h>
+	<string.h>
+	"utils.h"
+
